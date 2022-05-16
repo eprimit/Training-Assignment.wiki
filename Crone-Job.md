@@ -11,7 +11,8 @@ Ans : kubectl apply -f cronejob.yaml
 Ans : kubectl get cronejobs
 
 5. Observe and if possible, paste the results from your practicals.
-Ans : Image can be seen from below path
+
+Ans : Image can be seen from below 
 ![image](https://user-images.githubusercontent.com/105621311/168637849-891359d9-3f30-4ca9-a194-f264aec42837.png)
 
 6.Also identify how you would "permanently arrest" the jobs from running.
